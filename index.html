@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Template</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <button class="lang-btn" onclick="switchLang()">🌐 EN / AR</button>
+    <a href="dashboard.html" class="dashboard-btn">لوحة التحكم</a>
+
+    <h1 id="title">أقوى أدوات الذكاء الاصطناعي</h1>
+    <p id="subtitle">ضاعف أرباحك وطور عملك بمجموعة من أقوى الأدوات الذكية</p>
+
+    <div class="slider">
+        <div class="slides">
+            <img src="assets/images/slide1.jpg" />
+            <img src="assets/images/slide2.jpg" />
+            <img src="assets/images/slide3.jpg" />
+        </div>
+    </div>
+</header>
+
+<section>
+    <h2>تقييمات مستخدمين</h2>
+    <div class="reviews">
+        <div class="review">
+            <img src="assets/images/user1.jpg">
+            <p>“خدمة ممتازة! ساعدتني في تشغيل مشروعي بالكامل بالذكاء الاصطناعي.”</p>
+        </div>
+        <div class="review">
+            <img src="assets/images/user2.jpg">
+            <p>“تجربة رائعة… الدعم سريع والأدوات قوية جدًا.”</p>
+        </div>
+        <div class="review">
+            <img src="assets/images/user3.jpg">
+            <p>“حققت أرباح أعلى بـ 3 مرات خلال شهر واحد فقط.”</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 id="contactTitle">نموذج التواصل</h2>
+    <form onsubmit="event.preventDefault(); saveMessage();">
+        <input id="nameField" type="text" placeholder="اسمك" required>
+        <input id="emailField" type="email" placeholder="بريدك الإلكتروني" required>
+        <textarea id="msgField" rows="4" placeholder="رسالتك" required></textarea>
+        <button id="sendBtn" type="submit">إرسال الرسالة</button>
+    </form>
+</section>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
